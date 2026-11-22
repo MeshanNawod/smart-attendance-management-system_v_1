@@ -4,7 +4,7 @@
 
 The first stage of **Sentinel Swarm**, a multi-modal attendance system for the University of Peradeniya.
 
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![License: GPL v2+](https://img.shields.io/badge/License-GPL_v2%2B-blue?style=flat-square)
 
 </div>
 
@@ -34,4 +34,4 @@ Add these repository secrets under **Settings → Secrets and variables → Acti
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+GPL-2.0-or-later. See [LICENSE](LICENSE).
